@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forgive Me?</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffe6f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: bold;
+      margin-bottom: 40px;
+      color: #d63384;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    #yes {
+      background: #28a745;
+      color: white;
+    }
+
+    #no {
+      background: #dc3545;
+      color: white;
+      position: relative;
+    }
+
+    #message {
+      margin-top: 40px;
+      font-size: 2em;
+      color: #ff1493;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Syaza, would you forgive me?</h1>
+    <div class="buttons">
+      <button id="yes">Yes</button>
+      <button id="no">No</button>
+    </div>
+    <div id="message">💖 YAYYY ZEQREE LOVES YOU SO MUCH 💖</div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+    const yesBtn = document.getElementById("yes");
+    const message = document.getElementById("message");
+
+    // Make "No" button disappear when hovered
+    noBtn.addEventListener("mouseover", () => {
+      noBtn.style.display = "none";
+      setTimeout(() => {
+        noBtn.style.display = "inline-block"; // Reappear after 1s
+      }, 1000);
+    });
+
+    // Show message when "Yes" clicked
+    yesBtn.addEventListener("click", () => {
+      message.style.display = "block";
+    });
+  </script>
+</body>
+</html>
